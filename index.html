@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IOT</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="topo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/SENAI_S%C3%A3o_Paulo_logo.png" alt="Logo SENAI">
+    </header>
+
+    <h1>Gerenciamento de Lâmpadas com IOT</h1>
+
+    <div>
+        <button onclick="ligarTodasLampadas()">Ligar Todas</button>
+        <button onclick="desligarTodasLampadas()">Desligar Todas</button>
+    </div>
+
+    <h2>Lâmpada do Quarto 1</h2>
+
+    <div id="lp-quarto1" class="lampada">
+        💡
+    </div>
+
+    <button onclick="ligarLampadaQuarto1()">Ligar</button>
+
+    <button onclick="desligarLampadaQuarto1()">Desligar</button>
+
+    <h2>Lâmpada da Quarto 2</h2>
+
+    <div id="lp-quarto2" class="lampada">
+        💡
+    </div>
+
+    <button onclick="ligarLampadaQuarto2()">Ligar</button>
+
+    <button onclick="desligarLampadaQuarto2()">Desligar</button>
+
+    <h2>Lâmpada da Sala</h2>
+
+    <div id="lp-sala" class="lampada">
+        💡
+    </div>
+
+    <button onclick="ligarLampadaSala()">Ligar</button>
+
+    <button onclick="desligarLampadaSala()">Desligar</button>
+
+    <h2>Lâmpada da Cozinha</h2>
+
+    <div id="lp-cozinha" class="lampada">
+        💡
+    </div>
+
+    <button onclick="ligarLampadaCozinha()">Ligar</button>
+
+    <button onclick="desligarLampadaCozinha()">Desligar</button>
+</body>
+<script src="mqttws31.js"></script>
+<script src="index.js"></script>
+</html>
